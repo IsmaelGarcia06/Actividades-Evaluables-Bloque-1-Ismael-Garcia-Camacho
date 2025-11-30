@@ -1,0 +1,6 @@
+nombre = input("Ingrese su nombre: ")
+edad = input("Ingrese su edad: ")
+altura = input("Ingrese su altura en metros (por ejemplo, 1.75): ")
+edad = int(edad)
+altura = float(altura)
+print("Hola " + nombre + ", tienes " + str(edad) + " años y mides " + str(altura) + " metros.")

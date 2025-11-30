@@ -1,0 +1,5 @@
+print("Cual es su nombre?")
+nombre = input()
+print ("Cual es tu edad?")
+edad = input()
+print("Hola " + nombre + " tienes " + edad +" años. Bienvenid@S a Python 🚀")
